@@ -1,3 +1,4 @@
 # javascript_website_job
-SMIRNOV MAXIM
+name: SMIRNOV MAXIM 
+group: IT11Z
 variant IT-20
