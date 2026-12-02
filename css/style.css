@@ -5,43 +5,114 @@
 }
 
 :root {
-    --darkforest: #1b3a2f;
-    --buttoncolor: #7fb069;
-    --whitegray: #ffffff;
+    --dark-green: #1b3a2f;
+    --button-green: #7fb069;
+    --white: #ffffff;
 }
 
 body {
-    background-color: var(--darkforest);
-    color: var(--whitegray);
+    min-height: 100vh;
+    background-color: var(--dark-green);
+    color: #111111;
+    font-family: Arial, sans-serif;
 }
 
-.counter-controls button {
-    background-color: var(--buttoncolor);
-    width: 30px;
-    height: 30px;
-    border-radius: 20px;
-    color: var(--whitegray); 
-}
 
 .counter {
     width: 340px;
-    background-color: var(--whitegray);
-    padding: 20px;
+    max-width: 100%;
+    padding: 28px;
+    background-color: var(--white);
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
-    justify-self: center;
     align-self: center;
-    margin-top: 100px;
-    border-radius: 15px;
-    h1 {
-        font-family: "Arial", sans-serif;
-        color: var(--darkforest);
-        font-weight: 700;
+    justify-self: center;
+}
+
+.counter h1 {
+    color: var(--dark-green);
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+#sub-counter {
+    margin-top: 4px;
+    color: #777777;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.counter h2 {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.counter-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+    margin: 12px 0;
+}
+
+.counter-controls button {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--button-green);
+    color: var(--white);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#decrease-button {
+    background-color: #cccccc;
+}
+
+#count {
+    color: var(--dark-green);
+    font-size: 48px;
+    font-weight: bold;
+}
+
+#maximum-message, #discount-message {
+    display: none;
+}
+
+#unit-price {
+    margin-top: 8px;
+    color: #777777;
+    text-align: center;
+    font-size: 16px;
+}
+
+.counter > p:not(#sub-counter):not(#maximum-message):not(#discount-message):not(#unit-price) {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#reset-button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid var(--dark-green);
+    border-radius: 6px;
+    background-color: var(--white);
+    color: var(--dark-green);
+    font-size: 16px;
+}
+
+@media (max-width: 420px) {
+    .counter {
+        padding: 24px 20px;
     }
-    #sub-counter {
-        font-family: "Arial", sans-serif;
-        font-weight: 400;
-        font-size: 15px;
-        color: #999999;
+
+    .counter-controls {
+        gap: 24px;
     }
 }
