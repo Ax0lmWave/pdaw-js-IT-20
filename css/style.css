@@ -11,28 +11,28 @@
 }
 
 body {
-    min-height: 100vh;
     background-color: var(--dark-green);
     color: #111111;
     font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
 }
 
 
 .counter {
     width: 340px;
-    max-width: 100%;
     padding: 28px;
     background-color: var(--white);
     border-radius: 12px;
     display: flex;
     flex-direction: column;
-    align-self: center;
-    justify-self: center;
+    margin-top: 50%;
+    margin-bottom: 50%;
 }
 
 .counter h1 {
     color: var(--dark-green);
-    font-size: 32px;
+    font-size: 29px;
     line-height: 1.2;
 }
 
@@ -107,12 +107,3 @@ body {
     font-size: 16px;
 }
 
-@media (max-width: 420px) {
-    .counter {
-        padding: 24px 20px;
-    }
-
-    .counter-controls {
-        gap: 24px;
-    }
-}
