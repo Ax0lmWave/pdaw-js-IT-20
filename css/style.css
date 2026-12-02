@@ -6,11 +6,42 @@
 
 :root {
     --darkforest: #1b3a2f;
-    --buttoncolor: #1b3a2f;
-    --whitegray: #d6d6d6;
+    --buttoncolor: #7fb069;
+    --whitegray: #ffffff;
 }
 
 body {
     background-color: var(--darkforest);
     color: var(--whitegray);
+}
+
+.counter-controls button {
+    background-color: var(--buttoncolor);
+    width: 30px;
+    height: 30px;
+    border-radius: 20px;
+    color: var(--whitegray); 
+}
+
+.counter {
+    width: 340px;
+    background-color: var(--whitegray);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-self: center;
+    margin-top: 100px;
+    border-radius: 15px;
+    h1 {
+        font-family: "Arial", sans-serif;
+        color: var(--darkforest);
+        font-weight: 700;
+    }
+    #sub-counter {
+        font-family: "Arial", sans-serif;
+        font-weight: 400;
+        font-size: 15px;
+        color: #999999;
+    }
 }

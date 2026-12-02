@@ -7,19 +7,21 @@
     <title>pdaw-js-IT-20</title>
 </head>
 <body>
-    <main class="counter">
-        <h1>Ceainăria „Frunza de Jad”</h1>
-        <p>Comandă ceai la masă</p>
-        <h2>Ceainice</h2>
-        <div class="counter-controls">
-            <button id="decrease-button" type="button">−</button>
-            <span id="count">0</span>
-            <button id="increase-button" type="button">+</button>
+    <main>
+        <div class="counter">
+            <h1>Ceainăria „Frunza de Jad”</h1>
+            <p id="sub-counter">Comandă ceai la masă</p>
+            <h2>Ceainice</h2>
+            <div class="counter-controls">
+                <button id="decrease-button" type="button">−</button>
+                <span id="count">0</span>
+                <button id="increase-button" type="button">+</button>
+            </div>
+            <p id="maximum-message">Maximum 6 ceainice pe masă</p>
+            <p>Total: <span id="total-price">0</span> lei</p>
+            <p id="discount-message">Reducere 10% pentru 4 ceainice</p>
+            <button id="reset-button" type="button">Resetează</button>
         </div>
-        <p id="maximum-message">Maximum 6 ceainice pe masă</p>
-        <p>Total: <span id="total-price">0</span> lei</p>
-        <p id="discount-message">Reducere 10% pentru 4 ceainice</p>
-        <button id="reset-button" type="button">Resetează</button>
     </main>
     <script src="js/app.js"></script>
 </body>
